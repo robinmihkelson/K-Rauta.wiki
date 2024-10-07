@@ -12,6 +12,7 @@
 * Join the SMART NET loyalty program to earn points on purchases to get bonuses.
 * Choose various services they offer.
 * Use the search function to find specific products or browse categories such as home electronics, tools, or furniture.
+* Download the K-Rauta App
 * See where all their stores are located around Estonia from the "kauplused" tab.
 * Contact customer service for assistance with orders, warranties, or product inquiries​.
 
