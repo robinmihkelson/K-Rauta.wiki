@@ -15,7 +15,8 @@
 * See where all their stores are located around Estonia from the "kauplused" tab.
 * Contact customer service for assistance with orders, warranties, or product inquiries​.
 
-You can also become a Profikeskus business client which guarantees a 30 percent discount on the retail prices of the following product groups: 
+## You can also become a Profikeskus business client which guarantees a 30 percent discount on the retail prices of the following product groups: 
+
 * hand tools
 * accessories for power and battery tools
 * fasteners
